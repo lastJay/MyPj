@@ -15,6 +15,7 @@
 
     <Grid>
         <controls:PetCanvas x:Name="PetCanvas"
-                            Width="120" Height="120" />
+                            Width="120" Height="120"
+                            RenderBitmap="{Binding CurrentFrame}" />
     </Grid>
 </Window>
