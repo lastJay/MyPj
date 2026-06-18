@@ -1,0 +1,16 @@
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\bin\Debug\net8.0\DesktopPet.Rendering.deps.json
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\bin\Debug\net8.0\DesktopPet.Rendering.dll
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\bin\Debug\net8.0\DesktopPet.Rendering.pdb
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\bin\Debug\net8.0\DesktopPet.Core.dll
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\bin\Debug\net8.0\DesktopPet.Core.pdb
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.csproj.AssemblyReference.cache
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.GeneratedMSBuildEditorConfig.editorconfig
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.AssemblyInfoInputs.cache
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.AssemblyInfo.cs
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.csproj.CoreCompileInputs.cache
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.sourcelink.json
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopP.AEC2A494.Up2Date
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.dll
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\refint\DesktopPet.Rendering.dll
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\DesktopPet.Rendering.pdb
+D:\claudeCodeCache\MyPj\DesktopPet\src\DesktopPet.Rendering\obj\Debug\net8.0\ref\DesktopPet.Rendering.dll
