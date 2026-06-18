@@ -18,8 +18,7 @@ public class EvolutionService : IEvolutionService
     private const double GrumpyAffinityPenalty = 0.008;
     private const double MoodinessIncreaseFromGrumpy = 0.005;
     private const double ActivityIncreaseFromExcited = 0.005;
-    private const double FicklenessIncreaseRate = 0.003;
-
+    /// <inheritdoc />
     public void Evolve(
         PersonalityComponent personality,
         MoodComponent mood,
