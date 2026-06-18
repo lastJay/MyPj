@@ -19,6 +19,7 @@ public class InteractionService : IInteractionService
     // 快速点击检测
     private readonly Queue<DateTime> _recentClicks = new();
 
+    /// <inheritdoc />
     public bool HandleClick(
         StatsComponent stats,
         BehaviorComponent behavior,
@@ -56,6 +57,10 @@ public class InteractionService : IInteractionService
         return true;
     }
 
+    /// <inheritdoc />
+    /// <param name="mood">Reserved for future use — currently ignored.</param>
+    /// <param name="velocityX">Reserved for future use — currently ignored.</param>
+    /// <param name="velocityY">Reserved for future use — currently ignored.</param>
     public void HandleDragEnd(
         BehaviorComponent behavior,
         StatsComponent stats,
@@ -70,6 +75,7 @@ public class InteractionService : IInteractionService
         behavior.IsInteractable = true;
     }
 
+    /// <inheritdoc />
     public bool HandleHover(BehaviorComponent behavior)
     {
         return behavior.IsInteractable;

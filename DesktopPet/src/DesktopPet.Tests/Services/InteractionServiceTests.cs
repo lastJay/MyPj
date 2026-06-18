@@ -53,8 +53,12 @@ public class InteractionServiceTests
         }
 
         // 第6次应该被判定为过度交互，触发拒绝行为
-        // 此时今日互动次数 >= 5，Energy 应该设置到低值
-        Assert.True(stats.Energy < 0.5 || behavior.TodayRefusalCount > 0);
+        // 前5次正常互动（+0.05 每次），第6次触发拒绝（-0.1）
+        // Energy = 0.5 + 5*0.05 - 0.1 = 0.65
+        Assert.Equal(0.65, stats.Energy, 2);
+        Assert.Equal(1, behavior.TodayRefusalCount);
+        Assert.False(behavior.IsInteractable);
+        Assert.Equal(5, stats.TodayInteractCount);
     }
 
     [Fact]
