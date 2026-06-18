@@ -1,6 +1,7 @@
 package com.gamecommunity.model.entity;
 
 import com.baomidou.mybatisplus.annotation.*;
+import com.baomidou.mybatisplus.core.enums.FieldStrategy;
 import lombok.Data;
 
 import java.time.LocalDateTime;
@@ -19,6 +20,12 @@ public class Post {
     private Integer commentCount;
     private Boolean isPinned;
     private Boolean isEssence;
+
+    @TableField(insertStrategy = FieldStrategy.NEVER, updateStrategy = FieldStrategy.NEVER)
+    private String searchVector;
+
+    @TableField(fill = FieldFill.INSERT)
     private LocalDateTime createdAt;
+    @TableField(fill = FieldFill.INSERT_UPDATE)
     private LocalDateTime updatedAt;
 }
