@@ -16,6 +16,7 @@
 - 所有数值属性必须 clamp 到 [0.0, 1.0]
 - 所有 public 字段/属性必须包含 XML 文档注释（`/// <summary>`）
 - 枚举定义使用 `int` 作为底层类型
+- 所有 git commit message 使用中文
 
 ---
 ## File Structure
@@ -194,7 +195,7 @@ Expected: 构建成功，4个项目全部编译通过
 
 ```bash
 git add DesktopPet.sln src/
-git commit -m "chore: scaffold solution with Core/Rendering/App/Test projects"
+git commit -m "chore: 搭建项目脚手架，包含 Core/Rendering/App/Test 四个项目"
 ```
 
 ---
@@ -315,7 +316,7 @@ Expected: 构建成功
 
 ```bash
 git add src/DesktopPet.Core/Models/
-git commit -m "feat: add core enum types (MoodKind/BehaviorKind/RenderStyle) and MoodRecord"
+git commit -m "feat: 添加核心枚举类型 (MoodKind/BehaviorKind/RenderStyle) 和 MoodRecord"
 ```
 
 ---
@@ -502,7 +503,7 @@ Expected: 构建成功
 
 ```bash
 git add src/DesktopPet.Core/Components/
-git commit -m "feat: add 5 data components (Personality/Mood/Stats/Behavior/Render)"
+git commit -m "feat: 添加5个数据组件 (Personality/Mood/Stats/Behavior/Render)"
 ```
 
 ---
@@ -672,7 +673,7 @@ Expected: 构建成功
 
 ```bash
 git add src/DesktopPet.Core/Services/Interfaces/
-git commit -m "feat: add 4 service interfaces (Mood/Behavior/Interaction/Evolution)"
+git commit -m "feat: 添加4个服务接口 (Mood/Behavior/Interaction/Evolution)"
 ```
 
 ---
@@ -922,7 +923,7 @@ Expected: 6 passed
 
 ```bash
 git add src/DesktopPet.Core/Services/MoodService.cs src/DesktopPet.Tests/Services/MoodServiceTests.cs
-git commit -m "feat: implement MoodService with full test coverage (6 tests)"
+git commit -m "feat: 实现 MoodService 及完整测试覆盖 (6 个测试)"
 ```
 
 ---
@@ -1177,7 +1178,7 @@ Expected: 7 passed
 
 ```bash
 git add src/DesktopPet.Core/Services/BehaviorService.cs src/DesktopPet.Tests/Services/BehaviorServiceTests.cs
-git commit -m "feat: implement BehaviorService with full test coverage (7 tests)"
+git commit -m "feat: 实现 BehaviorService 及完整测试覆盖 (7 个测试)"
 ```
 
 ---
@@ -1390,7 +1391,7 @@ Expected: 7 passed
 
 ```bash
 git add src/DesktopPet.Core/Services/InteractionService.cs src/DesktopPet.Tests/Services/InteractionServiceTests.cs
-git commit -m "feat: implement InteractionService with rapid-click protection (7 tests)"
+git commit -m "feat: 实现 InteractionService 含防快速点击保护 (7 个测试)"
 ```
 
 ---
@@ -1615,7 +1616,7 @@ Expected: 8 passed
 
 ```bash
 git add src/DesktopPet.Core/Services/EvolutionService.cs src/DesktopPet.Tests/Services/EvolutionServiceTests.cs
-git commit -m "feat: implement EvolutionService with full test coverage (8 tests)"
+git commit -m "feat: 实现 EvolutionService 及完整测试覆盖 (8 个测试)"
 ```
 
 ---
@@ -1786,7 +1787,7 @@ Expected: 所有项目构建成功
 
 ```bash
 git add src/DesktopPet.Rendering/
-git commit -m "feat: add IRenderEngine interface and 3 placeholder render engines"
+git commit -m "feat: 添加 IRenderEngine 接口和3个渲染引擎占位实现"
 ```
 
 ---
@@ -1938,7 +1939,7 @@ Expected: 构建成功
 
 ```bash
 git add src/DesktopPet.App/
-git commit -m "feat: add desktop overlay window with Win32 transparency and PetCanvas control"
+git commit -m "feat: 添加桌面覆盖窗口（Win32 透明穿透）和 PetCanvas 控件"
 ```
 
 ---
@@ -2104,7 +2105,7 @@ Expected: 构建成功
 
 ```bash
 git add src/DesktopPet.App/ViewModels/
-git commit -m "feat: add PetViewModel with main tick loop orchestration"
+git commit -m "feat: 添加 PetViewModel 主循环编排"
 ```
 
 ---
@@ -2306,7 +2307,7 @@ Expected: 全部测试 passed
 
 ```bash
 git add src/DesktopPet.App/
-git commit -m "feat: wire up DI, ViewModel binding, and mouse interaction in MainWindow"
+git commit -m "feat: 整合 DI 注入、ViewModel 绑定和鼠标交互"
 ```
 
 ---
@@ -2337,5 +2338,5 @@ Expected: 0 warnings，0 errors，所有测试通过
 
 ```bash
 git add -A
-git commit -m "chore: code cleanup and final self-review fixes"
+git commit -m "chore: 代码清理和最终自检修复"
 ```
