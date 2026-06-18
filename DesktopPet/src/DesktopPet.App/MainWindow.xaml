@@ -1,0 +1,20 @@
+<Window x:Class="DesktopPet.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:DesktopPet.Controls"
+        Title="桌面电子宠物"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Width="120" Height="120"
+        ResizeMode="NoResize"
+        WindowStartupLocation="Manual"
+        Left="100" Top="100">
+
+    <Grid>
+        <controls:PetCanvas x:Name="PetCanvas"
+                            Width="120" Height="120" />
+    </Grid>
+</Window>
