@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git rev-parse *)",
+      "Bash(cat \"$\\(git rev-parse --git-path sdd\\)/progress.md\")",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\task-brief *)",
+      "Bash(mkdir -p D:/claudeCodeCache/MyPj/backend/src/main/java/com/gamecommunity)",
+      "Bash(mkdir -p D:/claudeCodeCache/MyPj/backend/src/main/resources)",
+      "Bash(mkdir -p D:/claudeCodeCache/MyPj/backend/src/test/resources)",
+      "Bash(mvn clean *)",
+      "Bash(./mvnw clean *)",
+      "Bash(java -version)",
+      "Bash(where mvn *)",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package 4dd6ba9 *)",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package af2baa8 *)",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package a85828c *)",
+      "Bash(mvn test *)",
+      "Bash(cmd.exe /c \"dir /s /b C:\\\\tools\\\\maven\\\\bin\\\\mvn.cmd C:\\\\apache-maven*\\\\bin\\\\mvn.cmd D:\\\\tools\\\\maven\\\\bin\\\\mvn.cmd\")",
+      "Bash(cmd.exe /c \"set MAVEN_HOME\")",
+      "Bash(cmd.exe /c \"set M2_HOME\")",
+      "Bash(cmd.exe /c \"where java\")",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package f8e7b81 *)",
+      "Bash(git *)",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package 66b3ffb *)",
+      "Bash(C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\review-package ea425a5 *)"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(ls *)",
+      "Bash(head -5 \"C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\\\\\task-brief\")",
+      "Bash(head -5 \"C:\\\\Users\\\\xutia\\\\.claude\\\\plugins\\\\cache\\\\claude-plugins-official\\\\superpowers\\\\6.0.2\\\\skills\\\\subagent-driven-development\\\\scripts\\\\\\\\review-package\")",
+      "Bash(bash *)",
+      "Bash(dotnet *)",
+      "Bash(where dotnet *)",
+      "Bash(/c/Program Files/dotnet/dotnet *)",
+      "Read(//c/Program Files/dotnet//**)",
+      "Read(//c/Program Files/dotnet/**)",
+      "Bash(winget search *)",
+      "Bash(winget install *)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" --list-sdks)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" --list-runtimes)",
+      "Bash(DOTNET_ROOT=\"/c/Program Files/dotnet\" /c/Program Files/dotnet/dotnet *)",
+      "Bash(export DOTNET_ROOT=\"/c/Program Files/dotnet\")",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" new sln -n DesktopPet)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" new classlib -n DesktopPet.Core -o src/DesktopPet.Core)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" new classlib -n DesktopPet.Rendering -o src/DesktopPet.Rendering)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" new wpf -n DesktopPet.App -o src/DesktopPet.App)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" new xunit -n DesktopPet.Tests -o src/DesktopPet.Tests)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" sln add src/DesktopPet.Core/DesktopPet.Core.csproj src/DesktopPet.Rendering/DesktopPet.Rendering.csproj src/DesktopPet.App/DesktopPet.App.csproj src/DesktopPet.Tests/DesktopPet.Tests.csproj)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" add src/DesktopPet.Rendering/DesktopPet.Rendering.csproj reference src/DesktopPet.Core/DesktopPet.Core.csproj)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" add src/DesktopPet.App/DesktopPet.App.csproj reference src/DesktopPet.Core/DesktopPet.Core.csproj)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" add src/DesktopPet.App/DesktopPet.App.csproj reference src/DesktopPet.Rendering/DesktopPet.Rendering.csproj)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" add src/DesktopPet.Tests/DesktopPet.Tests.csproj reference src/DesktopPet.Core/DesktopPet.Core.csproj)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" add src/DesktopPet.Tests/DesktopPet.Tests.csproj package NSubstitute)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" build)",
+      "Read(//d/claudeCodeCache/MyPj/**)",
+      "Bash(git rm *)",
+      "Bash(git commit *)",
+      "Bash(\"/c/Program Files/dotnet/dotnet\" clean)",
+      "Bash(git *)",
+      "Bash(grep -v \"///\")"
+    ]
+  }
+}
