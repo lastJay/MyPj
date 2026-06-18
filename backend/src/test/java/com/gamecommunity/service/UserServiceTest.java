@@ -59,4 +59,21 @@ class UserServiceTest {
         assertEquals("new bio", user.getBio());
         verify(userRepository).updateById(user);
     }
+
+    @Test
+    void updateProfile_shouldNotOverwriteNullFields() {
+        User user = new User();
+        user.setId(1L);
+        user.setBio("original bio");
+        user.setWebsite("https://original.com");
+        when(userRepository.selectById(1L)).thenReturn(user);
+
+        UpdateProfileRequest req = new UpdateProfileRequest();
+        req.setBio("new bio");  // only set bio, website stays null in DTO
+
+        userService.updateProfile(1L, req);
+        assertEquals("new bio", user.getBio());
+        assertEquals("https://original.com", user.getWebsite()); // should NOT be overwritten
+        verify(userRepository).updateById(user);
+    }
 }

@@ -40,9 +40,9 @@ public class UserService {
         if (user == null) {
             throw new IllegalArgumentException(ErrorCode.NOT_FOUND.getMessage());
         }
-        user.setBio(req.getBio());
-        user.setWebsite(req.getWebsite());
-        user.setAvatarUrl(req.getAvatarUrl());
+        if (req.getBio() != null) user.setBio(req.getBio());
+        if (req.getWebsite() != null) user.setWebsite(req.getWebsite());
+        if (req.getAvatarUrl() != null) user.setAvatarUrl(req.getAvatarUrl());
         userRepository.updateById(user);
     }
 }
