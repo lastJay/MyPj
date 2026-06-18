@@ -11,11 +11,20 @@ public class MoodService : IMoodService
 {
     private const double LowEnergyThreshold = 0.2;
     private const double BoredomHours = 4.0;
-    private const double RecentInteractionMinutes = 5.0;
+    private const double RecentInteractionHours = 5.0 / 60.0;
     private const double HighEnergyThreshold = 0.5;
 
     private static readonly Random Rng = new();
 
+    /// <summary>
+    /// 计算宠物当前心情。
+    /// </summary>
+    /// <param name="personality">个性组件</param>
+    /// <param name="stats">状态组件</param>
+    /// <param name="mood">心情组件（用于历史写入）</param>
+    /// <param name="currentTime">当前时间</param>
+    /// <param name="triggeredByInteraction">是否由用户互动触发重新计算</param>
+    /// <returns>(心情, 强度) 元组</returns>
     public (MoodKind mood, double strength) Calculate(
         PersonalityComponent personality,
         StatsComponent stats,
@@ -23,6 +32,10 @@ public class MoodService : IMoodService
         DateTime currentTime,
         bool triggeredByInteraction = false)
     {
+        ArgumentNullException.ThrowIfNull(personality);
+        ArgumentNullException.ThrowIfNull(stats);
+        ArgumentNullException.ThrowIfNull(mood);
+
         var baseMood = DetermineBaseMood(stats, currentTime, triggeredByInteraction);
         var finalMood = ApplyPersonalityShift(baseMood, personality);
         var strength = CalculateStrength(finalMood, stats, personality);
@@ -57,7 +70,7 @@ public class MoodService : IMoodService
             var hoursSinceLastInteraction = (currentTime - stats.LastInteractionAt.Value).TotalHours;
 
             // 最近互动（5分钟内）且精力充沛 -> 兴奋
-            if (hoursSinceLastInteraction < RecentInteractionMinutes / 60.0)
+            if (hoursSinceLastInteraction < RecentInteractionHours)
                 return MoodKind.Excited;
 
             // 超过4小时未互动且精力充沛 -> 无聊

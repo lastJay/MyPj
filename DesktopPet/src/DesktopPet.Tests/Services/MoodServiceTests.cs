@@ -25,7 +25,7 @@ public class MoodServiceTests
     [Fact]
     public void Calculate_LastInteractionOver4HoursAndEnergyAbove0_5_ReturnsBored()
     {
-        var personality = new PersonalityComponent();
+        var personality = new PersonalityComponent { Moodiness = 0.2 };
         var stats = new StatsComponent
         {
             Energy = 0.6,
@@ -57,7 +57,7 @@ public class MoodServiceTests
     [Fact]
     public void Calculate_DefaultCondition_ReturnsHappy()
     {
-        var personality = new PersonalityComponent();
+        var personality = new PersonalityComponent { Moodiness = 0.2 };
         var stats = new StatsComponent { Energy = 0.5 };
         var mood = new MoodComponent();
 
