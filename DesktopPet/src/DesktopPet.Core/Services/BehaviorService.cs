@@ -16,6 +16,7 @@ public class BehaviorService : IBehaviorService
     private const int MinStyleHoldTicks = 5;
     private const double StyleSwitchBaseProbability = 0.15;
 
+    /// <inheritdoc />
     public void Evaluate(
         MoodComponent mood,
         PersonalityComponent personality,
